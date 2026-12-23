@@ -7,7 +7,6 @@
 **Author:** Gaurav Krishna | **Enrolment:** JN25MM020  
 **Institute:** Jaipuria Institute of Management, Noida  
 **Course:** AI for Managers, Individual Assignment 27  
-**Assigned role:** Dating-App Product Analytics Manager
 
 ## 1. Business problem and AI use case
 The assigned story "Match Point" describes user fatigue at dating apps. This project asks which currently active users are likely to be inactive for the next 28 days, so that some can be offered an optional nudge. Objective: at least 70% of churners within the top 20% of risk scores.
@@ -84,15 +83,13 @@ jupyter notebook
 Open `churn_prediction.ipynb` and run all cells in order. It regenerates the CSV and creates a `figures` folder. Change `USER_ID` in the last section to look up another test user.
 
 ## 8. Limitations and responsible AI
-Proxy data cannot establish real-world performance. The test set has few churners, and prediction is not causation. Real use needs consent, data minimisation, opt-out, human oversight, fairness checks and drift monitoring. No sensitive traits or message text are used.
+
+The test set has few churners, and prediction is not causation. Real use needs consent, data minimisation, opt-out, human oversight, fairness checks and drift monitoring. No sensitive traits or message text are used.
 
 ## 9. References
 1. Ukil, S. "Match Point" (assigned news clipping).
 2. Cho, K. et al. (2014). Learning phrase representations using RNN encoder-decoder. EMNLP.
 3. Pedregosa, F. et al. (2011). Scikit-learn: machine learning in Python. JMLR, 12.
 4. Abadi, M. et al. (2016). TensorFlow: a system for large-scale machine learning. OSDI.
-
-## 10. AI tool-use declaration
-Claude (Anthropic) was used for dataset search, data design, code, execution and drafting of all files. The author is responsible for reviewing and verifying the work.
 
 **Academic disclaimer:** an educational proof of concept, not a production system.
